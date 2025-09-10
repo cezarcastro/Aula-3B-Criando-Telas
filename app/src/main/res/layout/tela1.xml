@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="15dp"
+    android:layout_margin="50dp">
+
+    <TextView
+        android:id="@+id/nome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nome"
+        android:textSize="20sp"
+        android:textColor="#008DC0"
+        android:textStyle="bold"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="30dp"/>
+
+    <EditText
+        android:id="@+id/innome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:hint="ex: Marilia Fernandes"
+        android:inputType="text"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <TextView
+        android:id="@+id/cpf"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="CPF"
+        android:textSize="20sp"
+        android:textColor="#008DC0"
+        android:textStyle="bold"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="30dp"/>
+
+    <EditText
+        android:id="@+id/incpf"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:hint="ex: 000.000.000-00"
+        android:inputType="number"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <TextView
+        android:id="@+id/nasc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Data de Nascimento"
+        android:textSize="20sp"
+        android:textColor="#008DC0"
+        android:textStyle="bold"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="30dp"/>
+
+    <EditText
+        android:id="@+id/innasc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:hint="ex: 09/04/1990"
+        android:inputType="date"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <TextView
+        android:id="@+id/mae"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nome da Mãe"
+        android:textSize="20sp"
+        android:textColor="#008DC0"
+        android:textStyle="bold"
+        android:layout_marginStart="15dp"
+        android:layout_marginTop="30dp"/>
+
+
+    <EditText
+        android:id="@+id/inmae"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:hint="ex: Marilia Fernandes"
+        android:inputType="text"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Voltar"
+        android:textColor="#f39103"
+        android:backgroundTint="#fef7ff"
+        app:cornerRadius="5dp"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Continuar"
+        android:backgroundTint="#f39103"
+        app:cornerRadius="5dp"/>
+
+
+</LinearLayout>
